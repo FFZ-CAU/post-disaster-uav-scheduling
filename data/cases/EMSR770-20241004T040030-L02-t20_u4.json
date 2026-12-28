@@ -1,0 +1,531 @@
+{
+  "case": "EMSR770-20241004T040030-L02-t20_u4",
+  "region": "EMSR770",
+  "layout_seed": 2,
+  "fleet_size": 4,
+  "base": {
+    "row": 16,
+    "column": 124,
+    "point": [
+      16,
+      124
+    ],
+    "xy_m": [
+      722340.3794995972,
+      4837614.381127937
+    ],
+    "lon": 17.757390663114588,
+    "lat": 43.6582757637073,
+    "elevation_m": 226.1808624267578,
+    "slope_degree": 1.6711344718933105,
+    "mapped_road_distance_m": 39.24614969484212,
+    "road": "Sulje Čilića",
+    "road_osm_id": "way/220276643",
+    "highway": "residential",
+    "ground_access_distance_m": 39.24614969484212,
+    "slope_180m_max_deg": 3.159212112426758,
+    "mapped_waterway_distance_m": 411.86271245293995,
+    "worldcover_class": 40
+  },
+  "targets": [
+    {
+      "row": 59,
+      "column": 134,
+      "point": [
+        59,
+        134
+      ],
+      "xy_m": [
+        722940.3794995972,
+        4835034.381127937
+      ],
+      "lon": 17.763758266684444,
+      "lat": 43.634892685594856,
+      "elevation_m": 200.2301788330078,
+      "slope_degree": 18.41048812866211,
+      "mapped_road_distance_m": 3.4864157864241316,
+      "road": "way/155895932",
+      "road_osm_id": "way/155895932",
+      "highway": "residential",
+      "target_id": "T01",
+      "range_m": 2648.8488065572938,
+      "nearest_place": "Djevor",
+      "place_osm_id": "node/1693866988"
+    },
+    {
+      "row": 54,
+      "column": 132,
+      "point": [
+        54,
+        132
+      ],
+      "xy_m": [
+        722820.3794995972,
+        4835334.381127937
+      ],
+      "lon": 17.762396038815332,
+      "lat": 43.63762670853184,
+      "elevation_m": 175.15435791015625,
+      "slope_degree": 5.377516269683838,
+      "mapped_road_distance_m": 17.864466171236725,
+      "road": "Djevorska",
+      "road_osm_id": "way/155895967",
+      "highway": "residential",
+      "target_id": "T02",
+      "range_m": 2329.978540673712,
+      "nearest_place": "Djevor",
+      "place_osm_id": "node/1693866988"
+    },
+    {
+      "row": 63,
+      "column": 131,
+      "point": [
+        63,
+        131
+      ],
+      "xy_m": [
+        722760.3794995972,
+        4834794.381127937
+      ],
+      "lon": 17.76143047532829,
+      "lat": 43.63278812399563,
+      "elevation_m": 174.27377319335938,
+      "slope_degree": 17.562936782836914,
+      "mapped_road_distance_m": 2.5418393949806464,
+      "road": "Djevorska",
+      "road_osm_id": "way/1174778454",
+      "highway": "unclassified",
+      "target_id": "T03",
+      "range_m": 2851.1050489240133,
+      "nearest_place": "Djevor",
+      "place_osm_id": "node/1693866988"
+    },
+    {
+      "row": 54,
+      "column": 137,
+      "point": [
+        54,
+        137
+      ],
+      "xy_m": [
+        723120.3794995972,
+        4835334.381127937
+      ],
+      "lon": 17.766110994611562,
+      "lat": 43.637536809102485,
+      "elevation_m": 206.76907348632812,
+      "slope_degree": 15.89883804321289,
+      "mapped_road_distance_m": 87.68503524675114,
+      "road": "way/507490752",
+      "road_osm_id": "way/507490752",
+      "highway": "residential",
+      "target_id": "T04",
+      "range_m": 2409.730275362784,
+      "nearest_place": "Djevor",
+      "place_osm_id": "node/1693866988"
+    },
+    {
+      "row": 16,
+      "column": 95,
+      "point": [
+        16,
+        95
+      ],
+      "xy_m": [
+        720600.3794995972,
+        4837614.381127937
+      ],
+      "lon": 17.73583610826276,
+      "lat": 43.6587940522723,
+      "elevation_m": 263.9477233886719,
+      "slope_degree": 8.058714866638184,
+      "mapped_road_distance_m": 11.499182277630274,
+      "road": "way/305029482",
+      "road_osm_id": "way/305029482",
+      "highway": "residential",
+      "target_id": "T05",
+      "range_m": 1740.0,
+      "nearest_place": "Zlate",
+      "place_osm_id": "node/1693813824"
+    },
+    {
+      "row": 16,
+      "column": 100,
+      "point": [
+        16,
+        100
+      ],
+      "xy_m": [
+        720900.3794995972,
+        4837614.381127937
+      ],
+      "lon": 17.73955245182065,
+      "lat": 43.658704981789576,
+      "elevation_m": 246.9150848388672,
+      "slope_degree": 7.3432111740112305,
+      "mapped_road_distance_m": 63.979116334121336,
+      "road": "way/732688838",
+      "road_osm_id": "way/732688838",
+      "highway": "residential",
+      "target_id": "T06",
+      "range_m": 1440.0,
+      "nearest_place": "Zlate",
+      "place_osm_id": "node/1693813824"
+    },
+    {
+      "row": 21,
+      "column": 97,
+      "point": [
+        21,
+        97
+      ],
+      "xy_m": [
+        720720.3794995972,
+        4837314.381127937
+      ],
+      "lon": 17.73719998900133,
+      "lat": 43.65606031075063,
+      "elevation_m": 246.10523986816406,
+      "slope_degree": 17.623001098632812,
+      "mapped_road_distance_m": 13.68097937971637,
+      "road": "way/507292439",
+      "road_osm_id": "way/507292439",
+      "highway": "primary",
+      "target_id": "T07",
+      "range_m": 1647.5436261295176,
+      "nearest_place": "Zlate",
+      "place_osm_id": "node/1693813824"
+    },
+    {
+      "row": 19,
+      "column": 89,
+      "point": [
+        19,
+        89
+      ],
+      "xy_m": [
+        720240.3794995972,
+        4837434.381127937
+      ],
+      "lon": 17.731303035620563,
+      "lat": 43.657281893061366,
+      "elevation_m": 258.74249267578125,
+      "slope_degree": 15.611881256103516,
+      "mapped_road_distance_m": 15.398360100168542,
+      "road": "way/1320778928",
+      "road_osm_id": "way/1320778928",
+      "highway": "residential",
+      "target_id": "T08",
+      "range_m": 2107.7001684300353,
+      "nearest_place": "Zlate",
+      "place_osm_id": "node/1693813824"
+    },
+    {
+      "row": 32,
+      "column": 127,
+      "point": [
+        32,
+        127
+      ],
+      "xy_m": [
+        722520.3794995972,
+        4836654.381127937
+      ],
+      "lon": 17.759224776841172,
+      "lat": 43.64958806226849,
+      "elevation_m": 197.5192108154297,
+      "slope_degree": 19.34025001525879,
+      "mapped_road_distance_m": 7.386816158292938,
+      "road": "Luška",
+      "road_osm_id": "way/576350192",
+      "highway": "residential",
+      "target_id": "T09",
+      "range_m": 976.7292357659824,
+      "nearest_place": "Lug",
+      "place_osm_id": "node/1693866400"
+    },
+    {
+      "row": 32,
+      "column": 132,
+      "point": [
+        32,
+        132
+      ],
+      "xy_m": [
+        722820.3794995972,
+        4836654.381127937
+      ],
+      "lon": 17.762940479733597,
+      "lat": 43.64949824641472,
+      "elevation_m": 214.1132049560547,
+      "slope_degree": 7.562987804412842,
+      "mapped_road_distance_m": 9.807459168759918,
+      "road": "way/1174778452",
+      "road_osm_id": "way/1174778452",
+      "highway": "service",
+      "target_id": "T10",
+      "range_m": 1073.312629199899,
+      "nearest_place": "Lug",
+      "place_osm_id": "node/1693866400"
+    },
+    {
+      "row": 27,
+      "column": 133,
+      "point": [
+        27,
+        133
+      ],
+      "xy_m": [
+        722880.3794995972,
+        4836954.381127937
+      ],
+      "lon": 17.76380743441956,
+      "lat": 43.65217833966651,
+      "elevation_m": 203.9418182373047,
+      "slope_degree": 27.285654067993164,
+      "mapped_road_distance_m": 26.582411970931826,
+      "road": "way/507292447",
+      "road_osm_id": "way/507292447",
+      "highway": "service",
+      "target_id": "T11",
+      "range_m": 852.7602242131137,
+      "nearest_place": "Lug",
+      "place_osm_id": "node/1693866400"
+    },
+    {
+      "row": 37,
+      "column": 124,
+      "point": [
+        37,
+        124
+      ],
+      "xy_m": [
+        722340.3794995972,
+        4836354.381127937
+      ],
+      "lon": 17.756871846563552,
+      "lat": 43.64694380628469,
+      "elevation_m": 209.72398376464844,
+      "slope_degree": 27.919391632080078,
+      "mapped_road_distance_m": 48.12892515416378,
+      "road": "way/307411009",
+      "road_osm_id": "way/307411009",
+      "highway": "primary",
+      "target_id": "T12",
+      "range_m": 1260.0,
+      "nearest_place": "Lug",
+      "place_osm_id": "node/1693866400"
+    },
+    {
+      "row": 86,
+      "column": 134,
+      "point": [
+        86,
+        134
+      ],
+      "xy_m": [
+        722940.3794995972,
+        4833414.381127937
+      ],
+      "lon": 17.76309027840182,
+      "lat": 43.62032303942555,
+      "elevation_m": 167.5063018798828,
+      "slope_degree": 8.152074813842773,
+      "mapped_road_distance_m": 8.252284768794217,
+      "road": "way/306866166",
+      "road_osm_id": "way/306866166",
+      "highway": "residential",
+      "target_id": "T13",
+      "range_m": 4242.640687119285,
+      "nearest_place": "Glogošnica",
+      "place_osm_id": "node/2534842674"
+    },
+    {
+      "row": 91,
+      "column": 135,
+      "point": [
+        91,
+        135
+      ],
+      "xy_m": [
+        723000.3794995972,
+        4833114.381127937
+      ],
+      "lon": 17.763709377670157,
+      "lat": 43.617606984383784,
+      "elevation_m": 181.0548858642578,
+      "slope_degree": 14.786067962646484,
+      "mapped_road_distance_m": 17.079925265424542,
+      "road": "way/306866166",
+      "road_osm_id": "way/306866166",
+      "highway": "residential",
+      "target_id": "T14",
+      "range_m": 4548.142477979334,
+      "nearest_place": "Glogošnica",
+      "place_osm_id": "node/2534842674"
+    },
+    {
+      "row": 82,
+      "column": 131,
+      "point": [
+        82,
+        131
+      ],
+      "xy_m": [
+        722760.3794995972,
+        4833654.381127937
+      ],
+      "lon": 17.76096078742373,
+      "lat": 43.62253539084445,
+      "elevation_m": 168.514892578125,
+      "slope_degree": 23.643526077270508,
+      "mapped_road_distance_m": 19.192431904405055,
+      "road": "way/744444854",
+      "road_osm_id": "way/744444854",
+      "highway": "unclassified",
+      "target_id": "T15",
+      "range_m": 3982.210441450828,
+      "nearest_place": "Glogošnica",
+      "place_osm_id": "node/2534842674"
+    },
+    {
+      "row": 81,
+      "column": 138,
+      "point": [
+        81,
+        138
+      ],
+      "xy_m": [
+        723180.3794995972,
+        4833714.381127937
+      ],
+      "lon": 17.766185186515767,
+      "lat": 43.62294921337555,
+      "elevation_m": 178.11048889160156,
+      "slope_degree": 24.531558990478516,
+      "mapped_road_distance_m": 23.644769312847117,
+      "road": "way/1286669901",
+      "road_osm_id": "way/1286669901",
+      "highway": "unclassified",
+      "target_id": "T16",
+      "range_m": 3989.4360503710295,
+      "nearest_place": "Glogošnica",
+      "place_osm_id": "node/2534842674"
+    },
+    {
+      "row": 16,
+      "column": 110,
+      "point": [
+        16,
+        110
+      ],
+      "xy_m": [
+        721500.3794995972,
+        4837614.381127937
+      ],
+      "lon": 17.746985087754272,
+      "lat": 43.65852647880152,
+      "elevation_m": 217.91270446777344,
+      "slope_degree": 18.90056800842285,
+      "mapped_road_distance_m": 16.26524348540599,
+      "road": "way/507292439",
+      "road_osm_id": "way/507292439",
+      "highway": "primary",
+      "target_id": "T17",
+      "range_m": 840.0,
+      "nearest_place": "Baćina",
+      "place_osm_id": "node/1693866354"
+    },
+    {
+      "row": 16,
+      "column": 105,
+      "point": [
+        16,
+        105
+      ],
+      "xy_m": [
+        721200.3794995972,
+        4837614.381127937
+      ],
+      "lon": 17.743268778325486,
+      "lat": 43.65861579063214,
+      "elevation_m": 231.0330810546875,
+      "slope_degree": 4.1088972091674805,
+      "mapped_road_distance_m": 10.608135645641434,
+      "road": "way/744393072",
+      "road_osm_id": "way/744393072",
+      "highway": "residential",
+      "target_id": "T18",
+      "range_m": 1140.0,
+      "nearest_place": "Zlate",
+      "place_osm_id": "node/1693813824"
+    },
+    {
+      "row": 29,
+      "column": 120,
+      "point": [
+        29,
+        120
+      ],
+      "xy_m": [
+        722100.3794995972,
+        4836834.381127937
+      ],
+      "lon": 17.754096792711405,
+      "lat": 43.651332457642134,
+      "elevation_m": 214.30633544921875,
+      "slope_degree": 26.693323135375977,
+      "mapped_road_distance_m": 12.216055725677084,
+      "road": "way/1323179883",
+      "road_osm_id": "way/1323179883",
+      "highway": "service",
+      "target_id": "T19",
+      "range_m": 816.0882305241266,
+      "nearest_place": "Lug",
+      "place_osm_id": "node/1693866400"
+    },
+    {
+      "row": 20,
+      "column": 83,
+      "point": [
+        20,
+        83
+      ],
+      "xy_m": [
+        719880.3794995972,
+        4837374.381127937
+      ],
+      "lon": 17.72681905784035,
+      "lat": 43.656848808298534,
+      "elevation_m": 265.029296875,
+      "slope_degree": 7.758119583129883,
+      "mapped_road_distance_m": 25.584839401540833,
+      "road": "way/220276659",
+      "road_osm_id": "way/220276659",
+      "highway": "primary",
+      "target_id": "T20",
+      "range_m": 2471.679590885518,
+      "nearest_place": "Zlate",
+      "place_osm_id": "node/1693813824"
+    }
+  ],
+  "targets_are_simulated_visits": true,
+  "local_crs_epsg": 32633,
+  "layout_box_wsen_m": [
+    715230.3794995972,
+    4830564.381127937,
+    723630.3794995972,
+    4837764.381127937
+  ],
+  "bounds_wsen_m": [
+    714870.3794995972,
+    4826604.381127937,
+    726870.3794995972,
+    4838604.381127937
+  ],
+  "terrain_file": "terrain/EMSR770.npz",
+  "weather_id": "EMSR770-20241004T040030",
+  "weather_file": "weather/EMSR770-20241004T040000.npz",
+  "task_utc": "2024-10-04T04:00:30+00:00",
+  "clock_origin_utc": "2024-10-04T04:00:00+00:00"
+}

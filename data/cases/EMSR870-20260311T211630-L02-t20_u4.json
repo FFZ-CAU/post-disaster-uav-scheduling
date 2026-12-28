@@ -1,0 +1,528 @@
+{
+  "case": "EMSR870-20260311T211630-L02-t20_u4",
+  "region": "EMSR870",
+  "layout_seed": 2,
+  "fleet_size": 4,
+  "base": {
+    "row": 78,
+    "column": 130,
+    "point": [
+      78,
+      130
+    ],
+    "lon": -78.98719390579855,
+    "lat": -0.2960396500170911,
+    "xy_m": [
+      724018.3446588563,
+      9967258.383559283
+    ],
+    "elevation_m": 984.5821533203125,
+    "slope_degree": 3.6108932495117188,
+    "mapped_road_distance_m": 19.641377252193205,
+    "ground_access_distance_m": 19.641377252193205,
+    "slope_180m_max_deg": 9.65841293334961,
+    "mapped_waterway_distance_m": 2248.490839878629,
+    "worldcover_class": 30
+  },
+  "targets": [
+    {
+      "row": 126,
+      "column": 112,
+      "point": [
+        126,
+        112
+      ],
+      "xy_m": [
+        722938.3446588563,
+        9964378.383559283
+      ],
+      "lon": -78.99688884202754,
+      "lat": -0.3220816453113231,
+      "elevation_m": 736.4232788085938,
+      "slope_degree": 5.45914888381958,
+      "mapped_road_distance_m": 3.4631793634071526,
+      "road": "Eloy Alfaro",
+      "road_osm_id": "way/369190944",
+      "highway": "",
+      "target_id": "T01",
+      "range_m": 3075.8413483143113,
+      "nearest_place": "Alluriquín",
+      "place_osm_id": "node/249420687"
+    },
+    {
+      "row": 126,
+      "column": 118,
+      "point": [
+        126,
+        118
+      ],
+      "xy_m": [
+        723298.3446588563,
+        9964378.383559283
+      ],
+      "lon": -78.99365555566015,
+      "lat": -0.32208100482684476,
+      "elevation_m": 747.08740234375,
+      "slope_degree": 12.791922569274902,
+      "mapped_road_distance_m": 6.628521588400531,
+      "road": "way/369190987",
+      "road_osm_id": "way/369190987",
+      "highway": "",
+      "target_id": "T02",
+      "range_m": 2968.6360504447157,
+      "nearest_place": "Alluriquín",
+      "place_osm_id": "node/249420687"
+    },
+    {
+      "row": 126,
+      "column": 107,
+      "point": [
+        126,
+        107
+      ],
+      "xy_m": [
+        722638.3446588563,
+        9964378.383559283
+      ],
+      "lon": -78.99958325224199,
+      "lat": -0.32208217826058133,
+      "elevation_m": 732.5391235351562,
+      "slope_degree": 10.441039085388184,
+      "mapped_road_distance_m": 12.003801945271624,
+      "road": "Avenida Quito",
+      "road_osm_id": "way/551696114",
+      "highway": "",
+      "target_id": "T03",
+      "range_m": 3193.5560117211035,
+      "nearest_place": "Alluriquín",
+      "place_osm_id": "node/249420687"
+    },
+    {
+      "row": 120,
+      "column": 111,
+      "point": [
+        120,
+        111
+      ],
+      "xy_m": [
+        722878.3446588563,
+        9964738.383559283
+      ],
+      "lon": -78.99742835602623,
+      "lat": -0.31882672266214773,
+      "elevation_m": 827.747314453125,
+      "slope_degree": 7.4895429611206055,
+      "mapped_road_distance_m": 50.608235886748254,
+      "road": "way/798941235",
+      "road_osm_id": "way/798941235",
+      "highway": "",
+      "target_id": "T04",
+      "range_m": 2765.8633371878664,
+      "nearest_place": "Alluriquín",
+      "place_osm_id": "node/249420687"
+    },
+    {
+      "row": 95,
+      "column": 204,
+      "point": [
+        95,
+        204
+      ],
+      "xy_m": [
+        728458.3446588563,
+        9966238.383559283
+      ],
+      "lon": -78.94731577430547,
+      "lat": -0.3052545839196113,
+      "elevation_m": 1108.624755859375,
+      "slope_degree": 11.363308906555176,
+      "mapped_road_distance_m": 65.76400277743214,
+      "road": "way/241412549",
+      "road_osm_id": "way/241412549",
+      "highway": "",
+      "target_id": "T05",
+      "range_m": 4555.655825454772,
+      "nearest_place": "América Libre",
+      "place_osm_id": "node/2506429813"
+    },
+    {
+      "row": 94,
+      "column": 199,
+      "point": [
+        94,
+        199
+      ],
+      "xy_m": [
+        728158.3446588563,
+        9966298.383559283
+      ],
+      "lon": -78.95001019984275,
+      "lat": -0.304712612621989,
+      "elevation_m": 1098.882080078125,
+      "slope_degree": 10.857524871826172,
+      "mapped_road_distance_m": 62.03102743271459,
+      "road": "way/241412549",
+      "road_osm_id": "way/241412549",
+      "highway": "",
+      "target_id": "T06",
+      "range_m": 4249.847056071548,
+      "nearest_place": "América Libre",
+      "place_osm_id": "node/2506429813"
+    },
+    {
+      "row": 100,
+      "column": 200,
+      "point": [
+        100,
+        200
+      ],
+      "xy_m": [
+        728218.3446588563,
+        9965938.383559283
+      ],
+      "lon": -78.94947071599952,
+      "lat": -0.30796744166837103,
+      "elevation_m": 1021.0266723632812,
+      "slope_degree": 12.255545616149902,
+      "mapped_road_distance_m": 19.0884776893606,
+      "road": "way/241412545",
+      "road_osm_id": "way/241412545",
+      "highway": "",
+      "target_id": "T07",
+      "range_m": 4402.544718682594,
+      "nearest_place": "América Libre",
+      "place_osm_id": "node/2506429813"
+    },
+    {
+      "row": 91,
+      "column": 209,
+      "point": [
+        91,
+        209
+      ],
+      "xy_m": [
+        728758.3446588563,
+        9966478.383559283
+      ],
+      "lon": -78.94462186667714,
+      "lat": -0.3030841173638942,
+      "elevation_m": 1166.9256591796875,
+      "slope_degree": 20.884572982788086,
+      "mapped_road_distance_m": 16.731857733907763,
+      "road": "way/241412549",
+      "road_osm_id": "way/241412549",
+      "highway": "",
+      "target_id": "T08",
+      "range_m": 4803.748536299543,
+      "nearest_place": "América Libre",
+      "place_osm_id": "node/2506429813"
+    },
+    {
+      "row": 67,
+      "column": 145,
+      "point": [
+        67,
+        145
+      ],
+      "xy_m": [
+        724918.3446588563,
+        9967918.383559283
+      ],
+      "lon": -78.97911183982008,
+      "lat": -0.29007068282564863,
+      "elevation_m": 966.3868408203125,
+      "slope_degree": 12.636674880981445,
+      "mapped_road_distance_m": 11.332627102933753,
+      "road": "way/241412688",
+      "road_osm_id": "way/241412688",
+      "highway": "",
+      "target_id": "T09",
+      "range_m": 1116.0645142642963,
+      "nearest_place": "San Jose de Meme",
+      "place_osm_id": "node/2506430437"
+    },
+    {
+      "row": 72,
+      "column": 143,
+      "point": [
+        72,
+        143
+      ],
+      "xy_m": [
+        724798.3446588563,
+        9967618.383559283
+      ],
+      "lon": -78.98018910503215,
+      "lat": -0.2927833723082303,
+      "elevation_m": 999.43115234375,
+      "slope_degree": 9.961469650268555,
+      "mapped_road_distance_m": 65.81481879290538,
+      "road": "way/241412688",
+      "road_osm_id": "way/241412688",
+      "highway": "",
+      "target_id": "T10",
+      "range_m": 859.0692637965811,
+      "nearest_place": "San Jose de Meme",
+      "place_osm_id": "node/2506430437"
+    },
+    {
+      "row": 65,
+      "column": 150,
+      "point": [
+        65,
+        150
+      ],
+      "xy_m": [
+        725218.3446588563,
+        9968038.383559283
+      ],
+      "lon": -78.97641766406804,
+      "lat": -0.2889852021899847,
+      "elevation_m": 977.4988403320312,
+      "slope_degree": 11.419129371643066,
+      "mapped_road_distance_m": 21.71365657511129,
+      "road": "way/241412688",
+      "road_osm_id": "way/241412688",
+      "highway": "",
+      "target_id": "T11",
+      "range_m": 1431.2232530251874,
+      "nearest_place": "San Jose de Meme",
+      "place_osm_id": "node/2506430437"
+    },
+    {
+      "row": 64,
+      "column": 156,
+      "point": [
+        64,
+        156
+      ],
+      "xy_m": [
+        725578.3446588563,
+        9968098.383559283
+      ],
+      "lon": -78.97318452460657,
+      "lat": -0.2884421248685717,
+      "elevation_m": 1006.3816528320312,
+      "slope_degree": 14.909506797790527,
+      "mapped_road_distance_m": 3.763215597211451,
+      "road": "way/241412723",
+      "road_osm_id": "way/241412723",
+      "highway": "",
+      "target_id": "T12",
+      "range_m": 1771.778767228008,
+      "nearest_place": "San Jose de Meme",
+      "place_osm_id": "node/2506430437"
+    },
+    {
+      "row": 170,
+      "column": 90,
+      "point": [
+        170,
+        90
+      ],
+      "xy_m": [
+        721618.3446588563,
+        9961738.383559283
+      ],
+      "lon": -79.00873947431212,
+      "lat": -0.3459543645743762,
+      "elevation_m": 1077.8052978515625,
+      "slope_degree": 11.81892204284668,
+      "mapped_road_distance_m": 23.694757825455365,
+      "road": "way/241385142",
+      "road_osm_id": "way/241385142",
+      "highway": "",
+      "target_id": "T13",
+      "range_m": 6019.169377912537,
+      "nearest_place": "Selva Alegre",
+      "place_osm_id": "node/2506430577"
+    },
+    {
+      "row": 172,
+      "column": 95,
+      "point": [
+        172,
+        95
+      ],
+      "xy_m": [
+        721918.3446588563,
+        9961618.383559283
+      ],
+      "lon": -79.00604481556071,
+      "lat": -0.3470388101813257,
+      "elevation_m": 1061.60009765625,
+      "slope_degree": 11.0136137008667,
+      "mapped_road_distance_m": 34.41824437084708,
+      "road": "way/241385219",
+      "road_osm_id": "way/241385219",
+      "highway": "",
+      "target_id": "T14",
+      "range_m": 6018.2721772947425,
+      "nearest_place": "Selva Alegre",
+      "place_osm_id": "node/2506430577"
+    },
+    {
+      "row": 170,
+      "column": 85,
+      "point": [
+        170,
+        85
+      ],
+      "xy_m": [
+        721318.3446588563,
+        9961738.383559283
+      ],
+      "lon": -79.01143391057937,
+      "lat": -0.34595493363775603,
+      "elevation_m": 1108.6768798828125,
+      "slope_degree": 14.805516242980957,
+      "mapped_road_distance_m": 19.121589651826852,
+      "road": "way/241385142",
+      "road_osm_id": "way/241385142",
+      "highway": "",
+      "target_id": "T15",
+      "range_m": 6144.949145436437,
+      "nearest_place": "Selva Alegre",
+      "place_osm_id": "node/2506430577"
+    },
+    {
+      "row": 165,
+      "column": 90,
+      "point": [
+        165,
+        90
+      ],
+      "xy_m": [
+        721618.3446588563,
+        9962038.383559283
+      ],
+      "lon": -79.00874003774082,
+      "lat": -0.3432418214957609,
+      "elevation_m": 1063.726318359375,
+      "slope_degree": 13.870888710021973,
+      "mapped_road_distance_m": 75.15248279650234,
+      "road": "way/241385330",
+      "road_osm_id": "way/241385330",
+      "highway": "",
+      "target_id": "T16",
+      "range_m": 5745.293726172753,
+      "nearest_place": "Selva Alegre",
+      "place_osm_id": "node/2506430577"
+    },
+    {
+      "row": 113,
+      "column": 74,
+      "point": [
+        113,
+        74
+      ],
+      "xy_m": [
+        720658.3446588563,
+        9965158.383559283
+      ],
+      "lon": -79.0173678194797,
+      "lat": -0.31503302829592805,
+      "elevation_m": 709.7438354492188,
+      "slope_degree": 1.4464936256408691,
+      "mapped_road_distance_m": 40.57369981443825,
+      "road": "Vía Quito",
+      "road_osm_id": "way/33856458",
+      "highway": "",
+      "target_id": "T17",
+      "range_m": 3962.2720754637735,
+      "nearest_place": "El Paraiso",
+      "place_osm_id": "node/2506430276"
+    },
+    {
+      "row": 115,
+      "column": 80,
+      "point": [
+        115,
+        80
+      ],
+      "xy_m": [
+        721018.3446588563,
+        9965038.383559283
+      ],
+      "lon": -79.01413428896149,
+      "lat": -0.31611742909104906,
+      "elevation_m": 713.238525390625,
+      "slope_degree": 6.269746780395508,
+      "mapped_road_distance_m": 16.233263010365818,
+      "road": "Vía Quito",
+      "road_osm_id": "way/33856458",
+      "highway": "",
+      "target_id": "T18",
+      "range_m": 3732.077169620157,
+      "nearest_place": "El Paraiso",
+      "place_osm_id": "node/2506430276"
+    },
+    {
+      "row": 117,
+      "column": 85,
+      "point": [
+        117,
+        85
+      ],
+      "xy_m": [
+        721318.3446588563,
+        9964918.383559283
+      ],
+      "lon": -79.01143964949007,
+      "lat": -0.31720192889355764,
+      "elevation_m": 713.5488891601562,
+      "slope_degree": 16.018205642700195,
+      "mapped_road_distance_m": 4.032076402571755,
+      "road": "Vía Quito",
+      "road_osm_id": "way/33856458",
+      "highway": "",
+      "target_id": "T19",
+      "range_m": 3572.897983430257,
+      "nearest_place": "El Paraiso",
+      "place_osm_id": "node/2506430276"
+    },
+    {
+      "row": 92,
+      "column": 75,
+      "point": [
+        92,
+        75
+      ],
+      "xy_m": [
+        720718.3446588563,
+        9966418.383559283
+      ],
+      "lon": -79.01683104721269,
+      "lat": -0.30364018709505863,
+      "elevation_m": 988.56201171875,
+      "slope_degree": 8.861252784729004,
+      "mapped_road_distance_m": 9.175854958846333,
+      "road": "way/906116747",
+      "road_osm_id": "way/906116747",
+      "highway": "",
+      "target_id": "T20",
+      "range_m": 3405.231269679051,
+      "nearest_place": "El Paraiso",
+      "place_osm_id": "node/2506430276"
+    }
+  ],
+  "targets_are_simulated_visits": true,
+  "local_crs_epsg": 32717,
+  "layout_box_wsen_m": [
+    720508.3446588563,
+    9961468.383559283,
+    728908.3446588563,
+    9968668.383559283
+  ],
+  "bounds_wsen_m": [
+    716188.3446588563,
+    9959968.383559283,
+    730228.3446588563,
+    9971968.383559283
+  ],
+  "terrain_file": "terrain/EMSR870.npz",
+  "weather_id": "EMSR870-20260311T211630",
+  "weather_file": "weather/EMSR870-IFS.npz",
+  "task_utc": "2026-03-11T21:16:30+00:00",
+  "clock_origin_utc": "2026-03-11T19:55:00+00:00"
+}

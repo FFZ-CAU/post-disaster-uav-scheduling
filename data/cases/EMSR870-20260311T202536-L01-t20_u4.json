@@ -1,0 +1,488 @@
+{
+  "case": "EMSR870-20260311T202536-L01-t20_u4",
+  "region": "EMSR870",
+  "layout_seed": 1,
+  "fleet_size": 4,
+  "base": {
+    "row": 78,
+    "column": 130,
+    "point": [
+      78,
+      130
+    ],
+    "lon": -78.98719390579855,
+    "lat": -0.2960396500170911,
+    "xy_m": [
+      724018.3446588563,
+      9967258.383559283
+    ],
+    "elevation_m": 984.5821533203125,
+    "slope_degree": 3.6108932495117188,
+    "mapped_road_distance_m": 19.641377252193205,
+    "ground_access_distance_m": 19.641377252193205,
+    "slope_180m_max_deg": 9.65841293334961,
+    "mapped_waterway_distance_m": 2248.490839878629,
+    "worldcover_class": 30
+  },
+  "targets": [
+    {
+      "row": 112,
+      "column": 74,
+      "point": [
+        112,
+        74
+      ],
+      "lon": -79.01736792196276,
+      "lat": -0.31449051679420814,
+      "xy_m": [
+        720658.3446588563,
+        9965218.383559283
+      ],
+      "elevation_m": 708.7474975585938,
+      "slope_degree": 1.9671968221664429,
+      "mapped_road_distance_m": 21.713967167945402,
+      "target_id": "T01",
+      "nearest_place": "El Paraiso",
+      "place_osm_id": "node/2506430276",
+      "place_distance_m": 227.41739582028708,
+      "range_m": 3930.801444998208
+    },
+    {
+      "row": 114,
+      "column": 79,
+      "point": [
+        114,
+        79
+      ],
+      "lon": -79.01467327899901,
+      "lat": -0.3155750222516519,
+      "xy_m": [
+        720958.3446588563,
+        9965098.383559283
+      ],
+      "elevation_m": 710.7166137695312,
+      "slope_degree": 10.170517921447754,
+      "mapped_road_distance_m": 13.67379195527823,
+      "target_id": "T02",
+      "nearest_place": "El Paraiso",
+      "place_osm_id": "node/2506430276",
+      "place_distance_m": 550.0921694837402,
+      "range_m": 3745.557368403266
+    },
+    {
+      "row": 136,
+      "column": 76,
+      "point": [
+        136,
+        76
+      ],
+      "lon": -79.01628763670665,
+      "lat": -0.32751057790715155,
+      "xy_m": [
+        720778.3446588563,
+        9963778.383559283
+      ],
+      "elevation_m": 903.0797119140625,
+      "slope_degree": 20.42511749267578,
+      "mapped_road_distance_m": 79.84175920639137,
+      "target_id": "T03",
+      "nearest_place": "Nueva Esperanza",
+      "place_osm_id": "node/2506430267",
+      "place_distance_m": 318.567982719764,
+      "range_m": 4754.787061478148
+    },
+    {
+      "row": 139,
+      "column": 80,
+      "point": [
+        139,
+        80
+      ],
+      "lon": -79.01413176379079,
+      "lat": -0.3291376792923065,
+      "xy_m": [
+        721018.3446588563,
+        9963598.383559283
+      ],
+      "elevation_m": 944.365234375,
+      "slope_degree": 13.477063179016113,
+      "mapped_road_distance_m": 14.48918228752258,
+      "target_id": "T04",
+      "nearest_place": "Nueva Esperanza",
+      "place_osm_id": "node/2506430267",
+      "place_distance_m": 522.6142872013146,
+      "range_m": 4732.398968810639
+    },
+    {
+      "row": 114,
+      "column": 105,
+      "point": [
+        114,
+        105
+      ],
+      "lon": -79.00066227374954,
+      "lat": -0.31557231970351046,
+      "xy_m": [
+        722518.3446588563,
+        9965098.383559283
+      ],
+      "elevation_m": 872.6117553710938,
+      "slope_degree": 13.756673812866211,
+      "mapped_road_distance_m": 39.07340858506304,
+      "target_id": "T05",
+      "nearest_place": "La Loma",
+      "place_osm_id": "node/2506430182",
+      "place_distance_m": 65.08886609462905,
+      "range_m": 2629.752840097335
+    },
+    {
+      "row": 111,
+      "column": 109,
+      "point": [
+        111,
+        109
+      ],
+      "lon": -78.99850705551636,
+      "lat": -0.31394438649807915,
+      "xy_m": [
+        722758.3446588563,
+        9965278.383559283
+      ],
+      "elevation_m": 931.4382934570312,
+      "slope_degree": 16.82194709777832,
+      "mapped_road_distance_m": 41.45737292876259,
+      "target_id": "T06",
+      "nearest_place": "La Loma",
+      "place_osm_id": "node/2506430182",
+      "place_distance_m": 235.21730799008057,
+      "range_m": 2346.9128658729537
+    },
+    {
+      "row": 126,
+      "column": 113,
+      "point": [
+        126,
+        113
+      ],
+      "lon": -78.99634996051986,
+      "lat": -0.3220815386355285,
+      "xy_m": [
+        722998.3446588563,
+        9964378.383559283
+      ],
+      "elevation_m": 736.6676025390625,
+      "slope_degree": 6.234589099884033,
+      "mapped_road_distance_m": 14.708798113074932,
+      "target_id": "T07",
+      "nearest_place": "Alluriquín",
+      "place_osm_id": "node/249420687",
+      "place_distance_m": 22.730199022698358,
+      "range_m": 3055.2904935537636
+    },
+    {
+      "row": 129,
+      "column": 109,
+      "point": [
+        129,
+        109
+      ],
+      "lon": -78.99850516922744,
+      "lat": -0.3237094808840847,
+      "xy_m": [
+        722758.3446588563,
+        9964198.383559283
+      ],
+      "elevation_m": 744.1008911132812,
+      "slope_degree": 12.045206069946289,
+      "mapped_road_distance_m": 10.0299644763863,
+      "target_id": "T08",
+      "nearest_place": "Alluriquín",
+      "place_osm_id": "node/249420687",
+      "place_distance_m": 277.4510753284403,
+      "range_m": 3309.2597359530423
+    },
+    {
+      "row": 126,
+      "column": 118,
+      "point": [
+        126,
+        118
+      ],
+      "lon": -78.99365555566015,
+      "lat": -0.32208100482684476,
+      "xy_m": [
+        723298.3446588563,
+        9964378.383559283
+      ],
+      "elevation_m": 747.08740234375,
+      "slope_degree": 12.791922569274902,
+      "mapped_road_distance_m": 6.628521588400531,
+      "target_id": "T09",
+      "nearest_place": "Alluriquín",
+      "place_osm_id": "node/249420687",
+      "place_distance_m": 316.7883521465781,
+      "range_m": 2968.6360504447157
+    },
+    {
+      "row": 117,
+      "column": 119,
+      "point": [
+        117,
+        119
+      ],
+      "lon": -78.99311762331773,
+      "lat": -0.31719836697246473,
+      "xy_m": [
+        723358.3446588563,
+        9964918.383559283
+      ],
+      "elevation_m": 838.3180541992188,
+      "slope_degree": 13.822352409362793,
+      "mapped_road_distance_m": 11.634887358716266,
+      "target_id": "T10",
+      "nearest_place": "La Libertad",
+      "place_osm_id": "node/2506430181",
+      "place_distance_m": 26.756967017986582,
+      "range_m": 2431.295950722577
+    },
+    {
+      "row": 166,
+      "column": 112,
+      "point": [
+        166,
+        112
+      ],
+      "lon": -78.99688446128815,
+      "lat": -0.3437818328583051,
+      "xy_m": [
+        722938.3446588563,
+        9961978.383559283
+      ],
+      "elevation_m": 884.2041015625,
+      "slope_degree": 23.275541305541992,
+      "mapped_road_distance_m": 3.9221626780807255,
+      "target_id": "T11",
+      "nearest_place": "Las Damas",
+      "place_osm_id": "node/8168230007",
+      "place_distance_m": 11.172403833711991,
+      "range_m": 5389.322777492549
+    },
+    {
+      "row": 169,
+      "column": 116,
+      "point": [
+        169,
+        116
+      ],
+      "lon": -78.99472859119035,
+      "lat": -0.34540888908940265,
+      "xy_m": [
+        723178.3446588563,
+        9961798.383559283
+      ],
+      "elevation_m": 897.849853515625,
+      "slope_degree": 15.545309066772461,
+      "mapped_road_distance_m": 18.110330500447052,
+      "target_id": "T12",
+      "nearest_place": "Las Damas",
+      "place_osm_id": "node/8168230007",
+      "place_distance_m": 290.4475734768296,
+      "range_m": 5524.23750394568
+    },
+    {
+      "row": 162,
+      "column": 109,
+      "point": [
+        162,
+        109
+      ],
+      "lon": -78.9985015609719,
+      "lat": -0.3416121534008648,
+      "xy_m": [
+        722758.3446588563,
+        9962218.383559283
+      ],
+      "elevation_m": 874.2508544921875,
+      "slope_degree": 22.779325485229492,
+      "mapped_road_distance_m": 21.835863908971803,
+      "target_id": "T13",
+      "nearest_place": "Las Damas",
+      "place_osm_id": "node/8168230007",
+      "place_distance_m": 307.7360562850967,
+      "range_m": 5195.113088278253
+    },
+    {
+      "row": 166,
+      "column": 132,
+      "point": [
+        166,
+        132
+      ],
+      "lon": -78.98610684157549,
+      "lat": -0.3437795497842979,
+      "xy_m": [
+        724138.3446588563,
+        9961978.383559283
+      ],
+      "elevation_m": 1035.8310546875,
+      "slope_degree": 13.96412467956543,
+      "mapped_road_distance_m": 26.188024952132327,
+      "target_id": "T14",
+      "nearest_place": "Chimborazo",
+      "place_osm_id": "node/9340992178",
+      "place_distance_m": 23.058924698609616,
+      "range_m": 5281.363460319692
+    },
+    {
+      "row": 162,
+      "column": 135,
+      "point": [
+        162,
+        135
+      ],
+      "lon": -78.9844906585086,
+      "lat": -0.34160920413967527,
+      "xy_m": [
+        724318.3446588563,
+        9962218.383559283
+      ],
+      "elevation_m": 1050.07568359375,
+      "slope_degree": 18.602954864501953,
+      "mapped_road_distance_m": 31.27511758512454,
+      "target_id": "T15",
+      "nearest_place": "Chimborazo",
+      "place_osm_id": "node/9340992178",
+      "place_distance_m": 300.25539338365644,
+      "range_m": 5048.920676738742
+    },
+    {
+      "row": 118,
+      "column": 191,
+      "point": [
+        118,
+        191
+      ],
+      "lon": -78.95431861645952,
+      "lat": -0.31773320678512385,
+      "xy_m": [
+        727678.3446588563,
+        9964858.383559283
+      ],
+      "elevation_m": 807.812744140625,
+      "slope_degree": 20.331085205078125,
+      "mapped_road_distance_m": 16.513219465907994,
+      "target_id": "T16",
+      "nearest_place": "La Unión del Toachi",
+      "place_osm_id": "node/2506430213",
+      "place_distance_m": 16.683806787537286,
+      "range_m": 4376.711093960852
+    },
+    {
+      "row": 123,
+      "column": 192,
+      "point": [
+        123,
+        192
+      ],
+      "lon": -78.95377921331414,
+      "lat": -0.3204455502009472,
+      "xy_m": [
+        727738.3446588563,
+        9964558.383559283
+      ],
+      "elevation_m": 826.150146484375,
+      "slope_degree": 15.276494979858398,
+      "mapped_road_distance_m": 10.525770759026171,
+      "target_id": "T17",
+      "nearest_place": "La Unión del Toachi",
+      "place_osm_id": "node/2506430213",
+      "place_distance_m": 301.32346263842607,
+      "range_m": 4596.563934070753
+    },
+    {
+      "row": 115,
+      "column": 187,
+      "point": [
+        115,
+        187
+      ],
+      "lon": -78.95647440546746,
+      "lat": -0.316106163095548,
+      "xy_m": [
+        727438.3446588563,
+        9965038.383559283
+      ],
+      "elevation_m": 792.8416748046875,
+      "slope_degree": 24.735990524291992,
+      "mapped_road_distance_m": 17.734183358901188,
+      "target_id": "T18",
+      "nearest_place": "La Unión del Toachi",
+      "place_osm_id": "node/2506430213",
+      "place_distance_m": 293.5433882025159,
+      "range_m": 4077.352081927682
+    },
+    {
+      "row": 82,
+      "column": 184,
+      "point": [
+        82,
+        184
+      ],
+      "lon": -78.95809440842713,
+      "lat": -0.2982042586667311,
+      "xy_m": [
+        727258.3446588563,
+        9967018.383559283
+      ],
+      "elevation_m": 1056.3123779296875,
+      "slope_degree": 5.596390247344971,
+      "mapped_road_distance_m": 43.210508718588784,
+      "target_id": "T19",
+      "nearest_place": "San Jose de Pilaton",
+      "place_osm_id": "node/2506430441",
+      "place_distance_m": 20.724983589801802,
+      "range_m": 3248.876728963412
+    },
+    {
+      "row": 86,
+      "column": 187,
+      "point": [
+        86,
+        187
+      ],
+      "lon": -78.95647740524667,
+      "lat": -0.3003739210129392,
+      "xy_m": [
+        727438.3446588563,
+        9966778.383559283
+      ],
+      "elevation_m": 1074.98486328125,
+      "slope_degree": 8.087686538696289,
+      "mapped_road_distance_m": 32.35052976566821,
+      "target_id": "T20",
+      "nearest_place": "San Jose de Pilaton",
+      "place_osm_id": "node/2506430441",
+      "place_distance_m": 282.8302577157713,
+      "range_m": 3453.5199434779583
+    }
+  ],
+  "targets_are_simulated_visits": true,
+  "local_crs_epsg": 32717,
+  "layout_box_wsen_m": [
+    720508.3446588563,
+    9961468.383559283,
+    728908.3446588563,
+    9968668.383559283
+  ],
+  "bounds_wsen_m": [
+    716188.3446588563,
+    9959968.383559283,
+    730228.3446588563,
+    9971968.383559283
+  ],
+  "terrain_file": "terrain/EMSR870.npz",
+  "weather_id": "EMSR870-20260311T202536",
+  "weather_file": "weather/EMSR870-IFS.npz",
+  "task_utc": "2026-03-11T20:25:36.400000+00:00",
+  "clock_origin_utc": "2026-03-11T19:55:00+00:00"
+}

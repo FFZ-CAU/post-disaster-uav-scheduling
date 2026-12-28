@@ -1,0 +1,531 @@
+{
+  "case": "EMSR851-20251126T104530-L02-t20_u4",
+  "region": "EMSR851",
+  "layout_seed": 2,
+  "fleet_size": 4,
+  "base": {
+    "row": 103,
+    "column": 123,
+    "point": [
+      103,
+      123
+    ],
+    "xy_m": [
+      456279.7049778346,
+      794300.1127749125
+    ],
+    "lon": 80.604010221734,
+    "lat": 7.18573415570688,
+    "elevation_m": 474.8131103515625,
+    "slope_degree": 4.5122904777526855,
+    "mapped_road_distance_m": 158.07828500559873,
+    "road": "way/376383161",
+    "road_osm_id": "way/376383161",
+    "highway": "residential",
+    "ground_access_distance_m": 158.07828500559873,
+    "slope_180m_max_deg": 4.909714221954346,
+    "mapped_waterway_distance_m": 224.23155024261564,
+    "worldcover_class": 40
+  },
+  "targets": [
+    {
+      "row": 73,
+      "column": 97,
+      "point": [
+        73,
+        97
+      ],
+      "xy_m": [
+        454719.7049778346,
+        796100.1127749125
+      ],
+      "lon": 80.58986639240952,
+      "lat": 7.202003918971765,
+      "elevation_m": 515.2740478515625,
+      "slope_degree": 6.565803527832031,
+      "mapped_road_distance_m": 34.114971753906,
+      "road": "way/372150313",
+      "road_osm_id": "way/372150313",
+      "highway": "residential",
+      "target_id": "T01",
+      "range_m": 2381.931988953505,
+      "nearest_place": "Kotakedeniya",
+      "place_osm_id": "node/4430836979"
+    },
+    {
+      "row": 77,
+      "column": 94,
+      "point": [
+        77,
+        94
+      ],
+      "xy_m": [
+        454539.7049778346,
+        795860.1127749125
+      ],
+      "lon": 80.58823800015385,
+      "lat": 7.19983149859314,
+      "elevation_m": 500.8830871582031,
+      "slope_degree": 19.96853256225586,
+      "mapped_road_distance_m": 14.26485943827187,
+      "road": "way/326205586",
+      "road_osm_id": "way/326205586",
+      "highway": "residential",
+      "target_id": "T02",
+      "range_m": 2336.9210512980535,
+      "nearest_place": "Kotakedeniya",
+      "place_osm_id": "node/4430836979"
+    },
+    {
+      "row": 70,
+      "column": 93,
+      "point": [
+        70,
+        93
+      ],
+      "xy_m": [
+        454479.7049778346,
+        796280.1127749125
+      ],
+      "lon": 80.58769112074891,
+      "lat": 7.203630182504811,
+      "elevation_m": 511.0308837890625,
+      "slope_degree": 11.363475799560547,
+      "mapped_road_distance_m": 79.96660633464795,
+      "road": "way/326205586",
+      "road_osm_id": "way/326205586",
+      "highway": "residential",
+      "target_id": "T03",
+      "range_m": 2675.892374517331,
+      "nearest_place": "Kotakedeniya",
+      "place_osm_id": "node/4430836979"
+    },
+    {
+      "row": 68,
+      "column": 98,
+      "point": [
+        68,
+        98
+      ],
+      "xy_m": [
+        454779.7049778346,
+        796400.1127749125
+      ],
+      "lon": 80.59040740689858,
+      "lat": 7.20471810151335,
+      "elevation_m": 528.252197265625,
+      "slope_degree": 22.29571533203125,
+      "mapped_road_distance_m": 4.084337025666267,
+      "road": "way/372151769",
+      "road_osm_id": "way/372151769",
+      "highway": "service",
+      "target_id": "T04",
+      "range_m": 2580.697580112788,
+      "nearest_place": "Kotakedeniya",
+      "place_osm_id": "node/4430836979"
+    },
+    {
+      "row": 88,
+      "column": 183,
+      "point": [
+        88,
+        183
+      ],
+      "xy_m": [
+        459879.7049778346,
+        795200.1127749125
+      ],
+      "lon": 80.63660972469513,
+      "lat": 7.193902286266883,
+      "elevation_m": 703.120849609375,
+      "slope_degree": 17.434240341186523,
+      "mapped_road_distance_m": 9.703297877716722,
+      "road": "Gurukele Road",
+      "road_osm_id": "way/377088676",
+      "highway": "tertiary",
+      "target_id": "T05",
+      "range_m": 3710.7950630558944,
+      "nearest_place": "Nillambe",
+      "place_osm_id": "node/5406840531"
+    },
+    {
+      "row": 89,
+      "column": 178,
+      "point": [
+        89,
+        178
+      ],
+      "xy_m": [
+        459579.7049778346,
+        795140.1127749125
+      ],
+      "lon": 80.63389294193989,
+      "lat": 7.193357380649055,
+      "elevation_m": 650.3861083984375,
+      "slope_degree": 4.387709140777588,
+      "mapped_road_distance_m": 51.88062437099157,
+      "road": "way/1151131111",
+      "road_osm_id": "way/1151131111",
+      "highway": "service",
+      "target_id": "T06",
+      "range_m": 3405.231269679051,
+      "nearest_place": "Nillambe",
+      "place_osm_id": "node/5406840531"
+    },
+    {
+      "row": 83,
+      "column": 181,
+      "point": [
+        83,
+        181
+      ],
+      "xy_m": [
+        459759.7049778346,
+        795500.1127749125
+      ],
+      "lon": 80.63552067253435,
+      "lat": 7.196615134116636,
+      "elevation_m": 700.03076171875,
+      "slope_degree": 26.65218734741211,
+      "mapped_road_distance_m": 13.394625372984695,
+      "road": "Galaha Road",
+      "road_osm_id": "way/1185935885",
+      "highway": "primary",
+      "target_id": "T07",
+      "range_m": 3681.086796042712,
+      "nearest_place": "Nillambe",
+      "place_osm_id": "node/5406840531"
+    },
+    {
+      "row": 94,
+      "column": 181,
+      "point": [
+        94,
+        181
+      ],
+      "xy_m": [
+        459759.7049778346,
+        794840.1127749125
+      ],
+      "lon": 80.63552543447668,
+      "lat": 7.190644968866631,
+      "elevation_m": 670.1649780273438,
+      "slope_degree": 16.97681999206543,
+      "mapped_road_distance_m": 7.285780122057287,
+      "road": "Gurukele Road",
+      "road_osm_id": "way/377088676",
+      "highway": "tertiary",
+      "target_id": "T08",
+      "range_m": 3521.6473417990055,
+      "nearest_place": "Nillambe",
+      "place_osm_id": "node/5406840531"
+    },
+    {
+      "row": 129,
+      "column": 48,
+      "point": [
+        129,
+        48
+      ],
+      "xy_m": [
+        451779.7049778346,
+        792740.1127749125
+      ],
+      "lon": 80.56326639893237,
+      "lat": 7.171585970210262,
+      "elevation_m": 621.1837158203125,
+      "slope_degree": 15.953132629394531,
+      "mapped_road_distance_m": 8.236720162326195,
+      "road": "way/326224698",
+      "road_osm_id": "way/326224698",
+      "highway": "residential",
+      "target_id": "T09",
+      "range_m": 4762.730309391873,
+      "nearest_place": "Unambuwa",
+      "place_osm_id": "node/4440378726"
+    },
+    {
+      "row": 131,
+      "column": 53,
+      "point": [
+        131,
+        53
+      ],
+      "xy_m": [
+        452079.7049778346,
+        792620.1127749125
+      ],
+      "lon": 80.56598448823287,
+      "lat": 7.170503068144833,
+      "elevation_m": 627.1140747070312,
+      "slope_degree": 13.94364070892334,
+      "mapped_road_distance_m": 56.077934546225315,
+      "road": "way/326224698",
+      "road_osm_id": "way/326224698",
+      "highway": "residential",
+      "target_id": "T10",
+      "range_m": 4523.538437992984,
+      "nearest_place": "Unambuwa",
+      "place_osm_id": "node/4440378726"
+    },
+    {
+      "row": 124,
+      "column": 48,
+      "point": [
+        124,
+        48
+      ],
+      "xy_m": [
+        451779.7049778346,
+        793040.1127749125
+      ],
+      "lon": 80.56326381283887,
+      "lat": 7.17429966004359,
+      "elevation_m": 554.66650390625,
+      "slope_degree": 24.858509063720703,
+      "mapped_road_distance_m": 89.31963324210464,
+      "road": "way/372047151",
+      "road_osm_id": "way/372047151",
+      "highway": "residential",
+      "target_id": "T11",
+      "range_m": 4673.071794868981,
+      "nearest_place": "Unambuwa",
+      "place_osm_id": "node/4440378726"
+    },
+    {
+      "row": 125,
+      "column": 53,
+      "point": [
+        125,
+        53
+      ],
+      "xy_m": [
+        452079.7049778346,
+        792980.1127749125
+      ],
+      "lon": 80.56598140458506,
+      "lat": 7.173759497241047,
+      "elevation_m": 537.8475341796875,
+      "slope_degree": 9.203702926635742,
+      "mapped_road_distance_m": 88.00170613898338,
+      "road": "way/408505219",
+      "road_osm_id": "way/408505219",
+      "highway": "residential",
+      "target_id": "T12",
+      "range_m": 4402.544718682594,
+      "nearest_place": "Unambuwa",
+      "place_osm_id": "node/4440378726"
+    },
+    {
+      "row": 16,
+      "column": 131,
+      "point": [
+        16,
+        131
+      ],
+      "xy_m": [
+        456759.7049778346,
+        799520.1127749125
+      ],
+      "lon": 80.60831711641218,
+      "lat": 7.232956287328002,
+      "elevation_m": 609.5279541015625,
+      "slope_degree": 20.472509384155273,
+      "mapped_road_distance_m": 5.990250510984955,
+      "road": "Mowbray State Road",
+      "road_osm_id": "way/377613802",
+      "highway": "residential",
+      "target_id": "T13",
+      "range_m": 5242.022510443846,
+      "nearest_place": "Mowbray",
+      "place_osm_id": "node/5679751102"
+    },
+    {
+      "row": 16,
+      "column": 136,
+      "point": [
+        16,
+        136
+      ],
+      "xy_m": [
+        457059.7049778346,
+        799520.1127749125
+      ],
+      "lon": 80.6110345588586,
+      "lat": 7.232958614939214,
+      "elevation_m": 703.5234985351562,
+      "slope_degree": 17.57549476623535,
+      "mapped_road_distance_m": 41.129199159808124,
+      "road": "way/608722566",
+      "road_osm_id": "way/608722566",
+      "highway": "unclassified",
+      "target_id": "T14",
+      "range_m": 5277.95414909982,
+      "nearest_place": "Mowbray",
+      "place_osm_id": "node/5679751102"
+    },
+    {
+      "row": 17,
+      "column": 125,
+      "point": [
+        17,
+        125
+      ],
+      "xy_m": [
+        456399.7049778346,
+        799460.1127749125
+      ],
+      "lon": 80.60505665832927,
+      "lat": 7.232410733360624,
+      "elevation_m": 544.6116333007812,
+      "slope_degree": 21.652097702026367,
+      "mapped_road_distance_m": 6.920494244683704,
+      "road": "Galaha Road",
+      "road_osm_id": "way/160444142",
+      "highway": "primary",
+      "target_id": "T15",
+      "range_m": 5161.395160225576,
+      "nearest_place": "Mowbray",
+      "place_osm_id": "node/5679751102"
+    },
+    {
+      "row": 21,
+      "column": 133,
+      "point": [
+        21,
+        133
+      ],
+      "xy_m": [
+        456879.7049778346,
+        799220.1127749125
+      ],
+      "lon": 80.6094064252788,
+      "lat": 7.230243521543073,
+      "elevation_m": 664.8285522460938,
+      "slope_degree": 15.874133110046387,
+      "mapped_road_distance_m": 8.855266634023042,
+      "road": "way/539162402",
+      "road_osm_id": "way/539162402",
+      "highway": "residential",
+      "target_id": "T16",
+      "range_m": 4956.450342735212,
+      "nearest_place": "Mahakanda",
+      "place_osm_id": "node/5679751103"
+    },
+    {
+      "row": 130,
+      "column": 112,
+      "point": [
+        130,
+        112
+      ],
+      "xy_m": [
+        455619.7049778346,
+        792680.1127749125
+      ],
+      "lon": 80.59804533669063,
+      "lat": 7.171074968265836,
+      "elevation_m": 589.7550659179688,
+      "slope_degree": 9.688633918762207,
+      "mapped_road_distance_m": 7.1203170509208915,
+      "road": "way/883293344",
+      "road_osm_id": "way/883293344",
+      "highway": "residential",
+      "target_id": "T17",
+      "range_m": 1749.28556845359,
+      "nearest_place": "Wewathenna",
+      "place_osm_id": "node/5406842214"
+    },
+    {
+      "row": 131,
+      "column": 105,
+      "point": [
+        131,
+        105
+      ],
+      "xy_m": [
+        455199.7049778346,
+        792620.1127749125
+      ],
+      "lon": 80.59424191971127,
+      "lat": 7.170528885133211,
+      "elevation_m": 581.1800537109375,
+      "slope_degree": 15.7850923538208,
+      "mapped_road_distance_m": 5.175403878181751,
+      "road": "way/883366977",
+      "road_osm_id": "way/883366977",
+      "highway": "unclassified",
+      "target_id": "T18",
+      "range_m": 1997.1980372511887,
+      "nearest_place": "Wewathenna",
+      "place_osm_id": "node/5406842214"
+    },
+    {
+      "row": 126,
+      "column": 107,
+      "point": [
+        126,
+        107
+      ],
+      "xy_m": [
+        455319.7049778346,
+        792920.1127749125
+      ],
+      "lon": 80.5953263501736,
+      "lat": 7.1732435445807186,
+      "elevation_m": 530.9388427734375,
+      "slope_degree": 19.433948516845703,
+      "mapped_road_distance_m": 16.42329624661758,
+      "road": "way/883293344",
+      "road_osm_id": "way/883293344",
+      "highway": "residential",
+      "target_id": "T19",
+      "range_m": 1681.071087134628,
+      "nearest_place": "Wewathenna",
+      "place_osm_id": "node/5406842214"
+    },
+    {
+      "row": 130,
+      "column": 99,
+      "point": [
+        130,
+        99
+      ],
+      "xy_m": [
+        454839.7049778346,
+        792680.1127749125
+      ],
+      "lon": 80.59098095731764,
+      "lat": 7.171068734881863,
+      "elevation_m": 537.8836669921875,
+      "slope_degree": 9.679279327392578,
+      "mapped_road_distance_m": 22.341947597750103,
+      "road": "way/883366981",
+      "road_osm_id": "way/883366981",
+      "highway": "residential",
+      "target_id": "T20",
+      "range_m": 2167.4870241826134,
+      "nearest_place": "Naranwita",
+      "place_osm_id": "node/5406843141"
+    }
+  ],
+  "targets_are_simulated_visits": true,
+  "local_crs_epsg": 32644,
+  "layout_box_wsen_m": [
+    451629.7049778346,
+    792470.1127749125,
+    460029.7049778346,
+    799670.1127749125
+  ],
+  "bounds_wsen_m": [
+    448869.7049778346,
+    788510.1127749125,
+    460869.7049778346,
+    800510.1127749125
+  ],
+  "terrain_file": "terrain/EMSR851.npz",
+  "weather_id": "EMSR851-20251126T104530",
+  "weather_file": "weather/EMSR851-20251126T100000.npz",
+  "task_utc": "2025-11-26T10:45:30+00:00",
+  "clock_origin_utc": "2025-11-26T10:00:00+00:00"
+}

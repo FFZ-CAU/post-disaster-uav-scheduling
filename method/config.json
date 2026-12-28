@@ -1,0 +1,63 @@
+{
+  "mission_contract": {
+    "horizon_s": 21600.0,
+    "service_time_s": 120.0,
+    "turnaround_time_s": 300.0,
+    "maximum_sortie_duration_s": 2400.0,
+    "base_separation_s": 30.0,
+    "maximum_sortie_energy_j": null
+  },
+  "construction": {
+    "expansion": [
+      3,
+      6,
+      12,
+      20
+    ]
+  },
+  "mechanism": {
+    "quality_filter": 6
+  },
+  "performance": {
+    "horizontal_airspeed_mps": 12.0,
+    "maximum_climb_rate_mps": 5.0,
+    "maximum_descent_rate_mps": 4.0,
+    "level_flight_power_w": 300.0,
+    "mass_kg": 3.77,
+    "climb_efficiency": 0.75,
+    "minimum_agl_m": 50.0,
+    "minimum_usable_ground_speed_mps": 2.0,
+    "maximum_track_hold_crosswind_mps": 10.0
+  },
+  "weather_operating_limits": {
+    "reference_air_density_kg_m3": 1.225,
+    "maximum_sustained_wind_mps": 10.0,
+    "maximum_gust_wind_mps": 12.0,
+    "maximum_precipitation_rate_mm_h": 5.0,
+    "minimum_visibility_m": 1000.0,
+    "maximum_smoke_fraction": 1.0,
+    "parasitic_power_fraction_at_reference": 0.15,
+    "rain_power_penalty_per_mm_h": 0.0,
+    "maximum_rain_power_multiplier": 1.0
+  },
+  "targets": 20,
+  "aircraft": 4,
+  "schedule": {
+    "earliest_launch_offset_s": 90,
+    "launch_span_s": 120,
+    "preflight_lead_s": 8,
+    "publication_margin_s": 1,
+    "search_finalization_reserve_s": 2
+  },
+  "constructive": {
+    "greedy_budget_s": 15,
+    "window_budget_s": 8,
+    "future_beam_width": 16,
+    "neighbor_pairs": 2,
+    "projection_limit": 4,
+    "probe_limit": 24
+  },
+  "joint_search": {
+    "beam_width": 16
+  }
+}
